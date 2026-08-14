@@ -238,3 +238,10 @@ commit_plan.md
 
 # Large sample dataset (not distributed with the repo)
 Incident_Management_CSV.csv
+
+# Local scratch / test scripts (not part of the public repo)
+orchestration/update_workflows.py
+orchestration/workflow_runs.py
+orchestration/services/workflow_runs.py
+orchestration/test_db_workflow_script.py
+orchestration/test_workflow.py
