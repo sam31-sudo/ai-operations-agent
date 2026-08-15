@@ -1,0 +1,108 @@
+[
+  {
+    "id":1,
+    "name": "complex_incident",
+    "query":"Investigate INC24493",
+    "expected_findings": [
+      "level 2 or level 3 support",
+      "mulitple escalations",
+      "duration > 2 days and < 3 days",
+      "customer not satisfied"
+    ],
+    "expected":{
+      "final_resolver": "sarah",
+      "customer_satisfaction": 1,
+      "total_personnel": 7,
+      "number_of_handoffs": 9,
+      "support_levels_involved": 3
+    }
+  },
+  {
+    "id":2,
+    "name": "missing_incident",
+    "query": "Investigate INC_DOES_NOT_EXIST",
+    "expected_findings": [
+      "not found"
+    ],
+    "expected":{
+      "error_message": "Incident not found"
+    }
+  },
+  {
+    "id":3,
+    "name": "simple_incident",
+    "query": "Investigate INC2123",
+    "expected_findings": [
+      "resolved"
+    ],
+    "expected":{
+      "final_resolver": "sarah",
+      "customer_satisfaction": 2,
+      "number_of_handoffs": 3,
+      "total_personnel": 4,
+      "support_levels_involved": 2
+    }
+  },
+  {
+    "id":4,
+    "name": "simple_incident",
+    "query": "Investigate INC0818",
+    "expected_findings": [
+      "resolved"
+    ],
+    "expected":{
+      "final_resolver": "sarah",
+      "customer_satisfaction": 2,
+      "number_of_handoffs": 2,
+      "total_personnel": 4,
+      "support_levels_involved": 2
+    }
+  },
+  {
+    "id":5,
+    "name": "simple_incident",
+    "query": "Investigate INC0012",
+    "expected_findings": [
+      "resolved"
+    ],
+    "expected":{
+      "final_resolver": "sam",
+      "customer_satisfaction": 5,
+      "number_of_handoffs": 4,
+      "total_personnel": 4,
+      "support_levels_involved": 2
+    }
+  },
+  {
+    "id":6,
+    "name": "simple_incident",
+    "query": "Investigate INC0330",
+    "expected_findings": [
+      "resolved"
+    ],
+    "expected":{
+      "final_resolver": "emma",
+      "customer_satisfaction": 5,
+      "number_of_handoffs": 2,
+      "total_personnel": 3,
+      "support_levels_involved": 2
+    }
+  },
+  {
+    "id": 7,
+    "name": "high_priority_incident",
+    "query": "Investigate INC30713",
+    "expected_findings":[
+      "level 3 support",
+      "multiple escalations",
+      "customer not satisfied"
+    ],
+    "expected": {
+      "final_resolver": "michael",
+      "customer_satisfaction": 1,
+      "number_of_handoffs": 9,
+      "total_personnel": 8,
+      "support_levels_involved": 3
+    }
+  }
+]
