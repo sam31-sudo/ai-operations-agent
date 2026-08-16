@@ -5,6 +5,7 @@ __pycache__/
 .mypy_cache/
 
 .git/
+.github/
 
 .venv/
 venv/
@@ -12,3 +13,16 @@ venv/
 .env
 
 .DS_Store
+
+nextjs/node_modules/
+nextjs/.next/
+nextjs/tsconfig.tsbuildinfo
+
+memory/
+assets/
+
+Incident_Management_CSV.csv
+PITCH.md
+PROOF_OF_WORK.md
+commit_plan.md
+docker-compose.yml
