@@ -24,3 +24,8 @@ select = [
 [tool.ruff.format]
 indent-style = "space"
 quote-style = "double"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-ra --strict-markers"
