@@ -1,7 +1,8 @@
 
 from fastapi import APIRouter
-from api.schemas.agent import AgentRequest
+
 from agent.runtime import run_agent_execution_debug
+from api.schemas.agent import AgentRequest
 
 router = APIRouter()
 

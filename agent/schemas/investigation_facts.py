@@ -1,5 +1,6 @@
 from pydantic import BaseModel
 
+
 class InvestigationFacts(BaseModel):
   # Raw Facts
 

@@ -1,8 +1,9 @@
-from agent.logger import log_event
-from agent.utils.pretty_print import print_llm_response
-from pydantic import BaseModel
-from anthropic import AsyncAnthropic
 from typing import Any
+
+from anthropic import AsyncAnthropic
+from pydantic import BaseModel
+
+from agent.utils.pretty_print import print_llm_response
 
 anthropic_client = AsyncAnthropic()
 class PlannerDecision(BaseModel):
@@ -61,7 +62,7 @@ TOOLS = [
 
 
 async def decide_tool(messages:list):
-  system_prompt = f"""
+  system_prompt = """
     You are a AI investigative agent.
     You may call ONE tool per response.
     Never request multiple tools at ONCE.
@@ -80,14 +81,12 @@ async def decide_tool(messages:list):
   )
   llm_content = llm_response.content
   print_llm_response(llm_response)
-  tool_use = None
   tool_uses = []
   thought = ""
   for block in llm_content:
     if block.type == 'text':
       thought+=block.text
     if block.type == 'tool_use':
-      tool_use = block
       tool_uses.append(block)
 
   tool_names=[]

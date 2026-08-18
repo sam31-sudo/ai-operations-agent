@@ -1,9 +1,10 @@
 from dotenv import load_dotenv
+
 load_dotenv()
 
 from fastapi import FastAPI
 
-from api.routes import health, agent, workflows, evals
+from api.routes import agent, evals, health, workflows
 
 app = FastAPI()
 

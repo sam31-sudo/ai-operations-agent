@@ -1,6 +1,7 @@
 import json
 import time
 
+
 def log_event(event_type:str, payload: dict):
   event_log = {
     "timestamp": time.time(),

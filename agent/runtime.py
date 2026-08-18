@@ -1,11 +1,11 @@
-import asyncio
 import time
 import uuid
-from pydantic import BaseModel,Field
-from agent.tools.tools_registry import tools_registry, ALLOWED_TOOLS
-from agent.planner import decide_tool
+
+from pydantic import BaseModel, Field
+
 from agent.logger import log_event
-from agent.utils.fetch_tool_result import get_tool_result
+from agent.planner import decide_tool
+from agent.tools.tools_registry import ALLOWED_TOOLS, tools_registry
 
 MAX_ITERATIONS = 5
 class AgentState(BaseModel):

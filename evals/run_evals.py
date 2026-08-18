@@ -1,11 +1,12 @@
-import json
 import asyncio
+import json
+
 from agent.runtime import run_agent_execution_debug
-from agent.services.facts_extractor import build_investigation_facts
 from agent.services.analyzer import analyze_incident
-from agent.services.report_generator import generate_report
-from agent.services.human_review import request_human_approval
 from agent.services.approval import requires_human_approval
+from agent.services.facts_extractor import build_investigation_facts
+from agent.services.human_review import request_human_approval
+from agent.services.report_generator import generate_report
 from evals.scoring import compare_facts
 
 results = []

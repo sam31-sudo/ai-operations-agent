@@ -1,9 +1,10 @@
-from orchestration.state import WorkflowState
 from langgraph.types import interrupt
-from agent.schemas.investigation_facts import InvestigationFacts
+
 from agent.services.analyzer import analyze_incident
 from agent.services.facts_extractor import build_investigation_facts
 from agent.services.report_generator import generate_report
+from orchestration.state import WorkflowState
+
 
 def analysis_node(state: WorkflowState):
   state['analysis'] = analyze_incident(state['facts'])

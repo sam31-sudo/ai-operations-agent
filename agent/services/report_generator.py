@@ -1,5 +1,6 @@
-from agent.schemas.investigation_facts import InvestigationFacts
 from agent.schemas.incident_analysis import IncidentAnalysis
+from agent.schemas.investigation_facts import InvestigationFacts
+
 
 def generate_report(facts: InvestigationFacts, analysis:IncidentAnalysis) -> str:
   return f"""

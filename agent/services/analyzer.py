@@ -1,5 +1,6 @@
-from agent.schemas.investigation_facts import InvestigationFacts
 from agent.schemas.incident_analysis import IncidentAnalysis
+from agent.schemas.investigation_facts import InvestigationFacts
+
 
 def analyze_incident(facts:InvestigationFacts)->IncidentAnalysis:
   severity = "low"

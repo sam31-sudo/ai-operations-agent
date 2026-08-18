@@ -1,5 +1,7 @@
-from agent.schemas.investigation_facts import InvestigationFacts
 from datetime import datetime
+
+from agent.schemas.investigation_facts import InvestigationFacts
+
 
 def build_investigation_facts(incident:dict,duration:dict,timeline:list):
   if (incident is None or duration is None) or ("error" in incident or "error" in duration):
